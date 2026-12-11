@@ -20,15 +20,15 @@
     "@sm/metadata": "workspace:*",
     "@sm/records": "workspace:*",
     "csv-parse": "7.0.3",
-    "fflate": "0.8.3",
-    "kysely": "0.29.6",
+    "fflate": "0.8.4",
+    "kysely": "0.29.9",
     "saxes": "6.0.0"
   },
   "devDependencies": {
     "@sm/config": "workspace:*",
-    "@types/node": "26.6.2",
-    "eslint": "10.11.0",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
     "typescript": "6.0.3",
-    "vitest": "5.0.2"
+    "vitest": "5.1.2"
   }
 }
